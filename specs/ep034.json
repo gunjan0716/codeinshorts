@@ -1,0 +1,58 @@
+{
+  "type": "phone",
+  "id": 34,
+  "tag": "Flutter Tip",
+  "title": "Bottom navigation (Material 3) 🧭",
+  "hook": "The modern way to add bottom tabs in Flutter 🧭",
+  "screens": [
+    {
+      "bar": "Home",
+      "items": [
+        "Feed|Home tab",
+        "Trending|Home tab"
+      ],
+      "say": "NavigationBar at the bottom 👇"
+    },
+    {
+      "bar": "Search",
+      "accent": "#0EA5E9",
+      "items": [
+        "Search…|Search tab"
+      ],
+      "say": "Tap a tab → swap the page"
+    },
+    {
+      "bar": "Profile",
+      "accent": "#F472B6",
+      "items": [
+        "Gunjan|Profile tab",
+        "Settings|Profile tab"
+      ],
+      "say": "Each tab gets its own screen ✅"
+    }
+  ],
+  "code": "Scaffold(\n  body: pages[index],\n  bottomNavigationBar: NavigationBar(\n    selectedIndex: index,\n    onDestinationSelected: (i) =>\n        setState(() => index = i),\n    destinations: tabs,\n  ),\n);",
+  "lang": "main.dart",
+  "points": [
+    "NavigationBar is the Material 3 version",
+    "IndexedStack keeps each tab's state",
+    "3–5 destinations works best"
+  ],
+  "yt": {
+    "title": "Bottom Navigation Bar in Flutter (Material 3) 🧭 #shorts",
+    "description": "NavigationBar is the Material 3 way to add bottom tabs.\n\nbottomNavigationBar: NavigationBar(...)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#flutter #dart #flutterdev #appdevelopment #mobiledev #coding #shorts #programming",
+    "tags": [
+      "flutter",
+      "dart",
+      "flutter tips",
+      "flutter tutorial",
+      "app development",
+      "coding shorts",
+      "navigationbar",
+      "bottom navigation",
+      "material 3"
+    ]
+  },
+  "cta": "Next: Max Consecutive Ones 🧩 Don't miss it!",
+  "publishAt": "2026-12-29T13:00:00+05:30"
+}

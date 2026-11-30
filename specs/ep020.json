@@ -1,0 +1,56 @@
+{
+  "type": "phone",
+  "id": 20,
+  "tag": "Flutter Tip",
+  "title": "Fix 'Bottom Overflowed' 🟨⬛",
+  "hook": "Keyboard opens… yellow-black stripes 😱 Fix it in 1 line",
+  "screens": [
+    {
+      "bar": "Login",
+      "accent": "#EF4444",
+      "items": [
+        "Email|you@mail.com",
+        "Password|••••••••",
+        "Login|Tap",
+        "⌨️ Keyboard|OVERFLOWED BY 120 PX"
+      ],
+      "tap": 1,
+      "say": "Keyboard pushes the form → overflow 😱"
+    },
+    {
+      "bar": "Login",
+      "accent": "#22C55E",
+      "items": [
+        "Email|you@mail.com",
+        "Password|••••••••",
+        "Login|Tap",
+        "Scrolls smoothly|No overflow ✅"
+      ],
+      "say": "Wrap it in SingleChildScrollView ✅"
+    }
+  ],
+  "code": "Scaffold(\n  body: SingleChildScrollView(\n    child: LoginForm(),\n  ),\n);",
+  "lang": "main.dart",
+  "points": [
+    "The keyboard shrinks the screen, so content must scroll",
+    "Use ListView for long forms",
+    "resizeToAvoidBottomInset controls the resize"
+  ],
+  "yt": {
+    "title": "Fix 'Bottom Overflowed' in Flutter 🟨⬛ 1 Line #shorts",
+    "description": "The keyboard shrinks the screen; make the form scrollable.\n\nbody: SingleChildScrollView(child: ...)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#flutter #dart #flutterdev #appdevelopment #mobiledev #coding #shorts #programming",
+    "tags": [
+      "flutter",
+      "dart",
+      "flutter tips",
+      "flutter tutorial",
+      "app development",
+      "coding shorts",
+      "bottom overflowed",
+      "flutter keyboard",
+      "flutter error"
+    ]
+  },
+  "cta": "Next: Longest Substring 🧩 Don't miss it!",
+  "publishAt": "2026-12-15T13:00:00+05:30"
+}

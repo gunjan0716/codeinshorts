@@ -1,0 +1,53 @@
+{
+  "type": "phone",
+  "id": 22,
+  "tag": "Flutter Tip",
+  "title": "Responsive UI with LayoutBuilder 📱💻",
+  "hook": "Same app, phone AND tablet layout — one widget",
+  "screens": [
+    {
+      "bar": "Phone < 600px",
+      "items": [
+        "Inbox|1 column",
+        "Starred|1 column",
+        "Sent|1 column",
+        "Drafts|1 column"
+      ],
+      "say": "Narrow screen → single list 📱"
+    },
+    {
+      "bar": "Tablet ≥ 600px",
+      "accent": "#0EA5E9",
+      "items": [
+        "Inbox|list + preview",
+        "Starred|list + preview",
+        "Sent|list + preview",
+        "Drafts|list + preview"
+      ],
+      "say": "Wide screen → list + detail 💻"
+    }
+  ],
+  "code": "LayoutBuilder(\n  builder: (context, c) {\n    if (c.maxWidth < 600) {\n      return MobileLayout();\n    }\n    return TabletLayout();\n  },\n);",
+  "lang": "main.dart",
+  "points": [
+    "It uses the parent's size, not the whole screen",
+    "600px is a common phone/tablet breakpoint",
+    "MediaQuery.sizeOf gives the full screen size"
+  ],
+  "yt": {
+    "title": "Responsive Flutter UI with LayoutBuilder 📱💻 #shorts",
+    "description": "One widget switches between phone and tablet layouts.\n\nif (c.maxWidth < 600) return MobileLayout();\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#flutter #dart #flutterdev #appdevelopment #mobiledev #coding #shorts #programming",
+    "tags": [
+      "flutter",
+      "dart",
+      "flutter tips",
+      "flutter tutorial",
+      "app development",
+      "coding shorts",
+      "layoutbuilder",
+      "responsive flutter"
+    ]
+  },
+  "cta": "Next: Search Insert Position 🧩 Don't miss it!",
+  "publishAt": "2026-12-17T13:00:00+05:30"
+}

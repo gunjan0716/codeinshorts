@@ -1,0 +1,53 @@
+{
+  "type": "phone",
+  "id": 29,
+  "tag": "Flutter Tip",
+  "title": "Pull to refresh in 1 widget 🔄",
+  "hook": "Users expect pull-down-to-refresh. Here's how",
+  "screens": [
+    {
+      "bar": "News",
+      "items": [
+        "Old headline|2 hours ago",
+        "Old headline|3 hours ago",
+        "Old headline|5 hours ago"
+      ],
+      "say": "Pull down on the list 👇"
+    },
+    {
+      "bar": "News",
+      "accent": "#0EA5E9",
+      "items": [
+        "Breaking: new release 🚀|just now",
+        "Old headline|2 hours ago",
+        "Old headline|3 hours ago",
+        "Old headline|5 hours ago"
+      ],
+      "snack": "Updated",
+      "say": "Fresh data appears ✨"
+    }
+  ],
+  "code": "RefreshIndicator(\n  onRefresh: () async {\n    final news = await api.fetch();\n    setState(() => items = news);\n  },\n  child: ListView(children: tiles),\n);",
+  "lang": "main.dart",
+  "points": [
+    "onRefresh must return a Future",
+    "The child must be scrollable",
+    "AlwaysScrollableScrollPhysics for short lists"
+  ],
+  "yt": {
+    "title": "Pull to Refresh in Flutter 🔄 RefreshIndicator #shorts",
+    "description": "RefreshIndicator adds pull-to-refresh to any scrollable list.\n\nRefreshIndicator(onRefresh: ..., child: ListView(...))\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#flutter #dart #flutterdev #appdevelopment #mobiledev #coding #shorts #programming",
+    "tags": [
+      "flutter",
+      "dart",
+      "flutter tips",
+      "flutter tutorial",
+      "app development",
+      "coding shorts",
+      "refreshindicator",
+      "pull to refresh"
+    ]
+  },
+  "cta": "Next: Squares of Sorted Array 🧩 Don't miss it!",
+  "publishAt": "2026-12-24T13:00:00+05:30"
+}

@@ -1,0 +1,61 @@
+{
+  "type": "phone",
+  "id": 17,
+  "tag": "Flutter Tip",
+  "title": "FutureBuilder: loading, error, data ⏳",
+  "hook": "Stop forgetting the loading state in Flutter 👀",
+  "screens": [
+    {
+      "bar": "Users",
+      "items": [
+        "⏳ Loading…|ConnectionState.waiting"
+      ],
+      "say": "1. Show a spinner while waiting ⏳"
+    },
+    {
+      "bar": "Users",
+      "accent": "#EF4444",
+      "items": [
+        "⚠️ Something went wrong|snapshot.hasError",
+        "Retry|Tap to try again"
+      ],
+      "tap": 1,
+      "say": "2. Handle the error ⚠️"
+    },
+    {
+      "bar": "Users",
+      "accent": "#22C55E",
+      "items": [
+        "Aarav|aarav@mail.com",
+        "Riya|riya@mail.com",
+        "Kabir|kabir@mail.com",
+        "Meera|meera@mail.com"
+      ],
+      "say": "3. Show the data ✅"
+    }
+  ],
+  "code": "FutureBuilder(\n  future: usersFuture, // from initState\n  builder: (context, s) {\n    if (s.hasError) return ErrorView();\n    if (!s.hasData) return Spinner();\n    return UserList(s.data!);\n  },\n);",
+  "lang": "main.dart",
+  "points": [
+    "Create the future in initState, not in build",
+    "Always handle waiting, error and data",
+    "Use ConnectionState for finer control"
+  ],
+  "yt": {
+    "title": "FutureBuilder: Loading, Error & Data ⏳ Flutter #shorts",
+    "description": "Handle all three states of an API call with FutureBuilder.\n\nCreate the Future in initState, not in build()\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#flutter #dart #flutterdev #appdevelopment #mobiledev #coding #shorts #programming",
+    "tags": [
+      "flutter",
+      "dart",
+      "flutter tips",
+      "flutter tutorial",
+      "app development",
+      "coding shorts",
+      "futurebuilder",
+      "flutter api",
+      "flutter async"
+    ]
+  },
+  "cta": "Next: Product Except Self 🧩 Don't miss it!",
+  "publishAt": "2026-12-12T13:00:00+05:30"
+}

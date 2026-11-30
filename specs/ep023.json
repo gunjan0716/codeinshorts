@@ -1,0 +1,73 @@
+{
+  "type": "leetcode",
+  "id": 35,
+  "title": "Search Insert Position",
+  "difficulty": "Easy",
+  "hook": "Binary search's most useful twist 🎯",
+  "problem": "Sorted array. Return target's index, or where it would be inserted.",
+  "array": [
+    1,
+    3,
+    5,
+    6
+  ],
+  "approach": "Binary search 🎯",
+  "idea": "When the search ends, L is exactly the insert spot.",
+  "steps": [
+    {
+      "hl": [
+        1
+      ],
+      "ptr": {
+        "L": 0,
+        "M": 1,
+        "R": 3
+      },
+      "vars": "nums[1] = 3 > 2",
+      "say": "Too big → R = M − 1"
+    },
+    {
+      "hl": [
+        0
+      ],
+      "ptr": {
+        "M": 0
+      },
+      "vars": "nums[0] = 1 < 2",
+      "say": "Too small → L = M + 1"
+    },
+    {
+      "hl": [
+        1
+      ],
+      "ptr": {
+        "L": 1
+      },
+      "vars": "L > R → insert at L = 1 ✅",
+      "say": "L is the insert position ✅"
+    }
+  ],
+  "code": "def searchInsert(nums, target):\n    L, R = 0, len(nums) - 1\n    while L <= R:\n        M = (L + R) // 2\n        if nums[M] == target: return M\n        if nums[M] < target:\n            L = M + 1\n        else:\n            R = M - 1\n    return L",
+  "lang": "python",
+  "time": "O(log n)",
+  "space": "O(1)",
+  "tip": "When the loop ends, L is where target belongs",
+  "target": 2,
+  "yt": {
+    "title": "Search Insert Position 🎯 LeetCode 35 Binary Search #shorts",
+    "description": "LeetCode 35 – Search Insert Position with binary search.\n\n⏱ Time: O(log n) | Space: O(1)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#leetcode #dsa #coding #python #interviewprep #shorts #programming #codinginterview",
+    "tags": [
+      "leetcode",
+      "leetcode 35",
+      "search insert position",
+      "dsa",
+      "python",
+      "coding interview",
+      "coding shorts",
+      "binary search",
+      "search insert position"
+    ]
+  },
+  "cta": "Next: SnackBar the right way 🍫 🧩 Don't miss it!",
+  "publishAt": "2026-12-18T13:00:00+05:30"
+}

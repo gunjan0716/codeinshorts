@@ -1,0 +1,85 @@
+{
+  "type": "leetcode",
+  "id": 283,
+  "title": "Move Zeroes",
+  "difficulty": "Easy",
+  "hook": "Most people use an extra array here. You don't need it 👀",
+  "problem": "Move all 0s to the end, keep the order of the rest. In place!",
+  "array": [
+    0,
+    1,
+    0,
+    3,
+    12
+  ],
+  "approach": "Two pointers 💡",
+  "idea": "Keep a write pointer w. Every non-zero goes to nums[w].",
+  "steps": [
+    {
+      "hl": [
+        0
+      ],
+      "ptr": {
+        "i": 0,
+        "w": 0
+      },
+      "vars": "[0, 1, 0, 3, 12]",
+      "say": "0 → skip it, w stays"
+    },
+    {
+      "hl": [
+        1
+      ],
+      "ptr": {
+        "i": 1,
+        "w": 0
+      },
+      "vars": "[1, 0, 0, 3, 12]",
+      "say": "1 ≠ 0 → swap into w, w = 1"
+    },
+    {
+      "hl": [
+        3
+      ],
+      "ptr": {
+        "i": 3,
+        "w": 1
+      },
+      "vars": "[1, 3, 0, 0, 12]",
+      "say": "3 ≠ 0 → swap, w = 2"
+    },
+    {
+      "hl": [
+        4
+      ],
+      "ptr": {
+        "i": 4,
+        "w": 2
+      },
+      "vars": "[1, 3, 12, 0, 0] ✅",
+      "say": "12 → swap. Zeroes end up last ✅"
+    }
+  ],
+  "code": "def moveZeroes(nums):\n    w = 0\n    for i, x in enumerate(nums):\n        if x:\n            nums[w], nums[i] = x, nums[w]\n            w += 1",
+  "lang": "python",
+  "time": "O(n)",
+  "space": "O(1)",
+  "tip": "Swap instead of overwrite → one single pass",
+  "yt": {
+    "title": "Move Zeroes in One Pass ⚡ LeetCode 283 #shorts",
+    "description": "LeetCode 283 – Move Zeroes in place with a write pointer.\n\n⏱ Time: O(n) | Space: O(1)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#leetcode #dsa #coding #python #interviewprep #shorts #programming #codinginterview",
+    "tags": [
+      "leetcode",
+      "leetcode 283",
+      "move zeroes",
+      "dsa",
+      "python",
+      "coding interview",
+      "coding shorts",
+      "move zeroes",
+      "two pointers"
+    ]
+  },
+  "cta": "Next: Remove Duplicates 🧩 Don't miss it!",
+  "publishAt": "2026-12-06T13:00:00+05:30"
+}

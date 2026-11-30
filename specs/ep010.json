@@ -1,0 +1,68 @@
+{
+  "type": "phone",
+  "id": 10,
+  "tag": "Flutter Tip",
+  "title": "Stop using ListView for long lists 🚀",
+  "hook": "Your Flutter list lags? This one change fixes it",
+  "screens": [
+    {
+      "bar": "Feed",
+      "accent": "#EF4444",
+      "items": [
+        "Post #1|built",
+        "Post #2|built",
+        "Post #3|built",
+        "… 10,000 more|all built 😱"
+      ],
+      "say": "ListView builds ALL items at once 😱"
+    },
+    {
+      "bar": "Feed",
+      "accent": "#0EA5E9",
+      "items": [
+        "Post #1|built on demand",
+        "Post #2|built on demand",
+        "Post #3|built on demand",
+        "Post #4|built on demand"
+      ],
+      "say": "ListView.builder builds only what's visible ⚡"
+    },
+    {
+      "bar": "Feed",
+      "dark": true,
+      "accent": "#22C55E",
+      "items": [
+        "Post #812|smooth",
+        "Post #813|smooth",
+        "Post #814|smooth",
+        "Post #815|smooth"
+      ],
+      "snack": "60 fps ✅",
+      "say": "Smooth even with 10k items 💯"
+    }
+  ],
+  "code": "ListView.builder(\n  itemCount: posts.length,\n  itemBuilder: (context, i) {\n    return PostTile(post: posts[i]);\n  },\n);",
+  "lang": "main.dart",
+  "points": [
+    "builder creates items lazily as they scroll in",
+    "Use it for any long or infinite list",
+    "Add itemExtent when rows have a fixed height"
+  ],
+  "yt": {
+    "title": "Stop Using ListView for Long Lists 🚀 Flutter Tip #shorts",
+    "description": "ListView.builder only builds the rows on screen, so long lists stay smooth.\n\nListView.builder(itemCount, itemBuilder)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#flutter #dart #flutterdev #appdevelopment #mobiledev #coding #shorts #programming",
+    "tags": [
+      "flutter",
+      "dart",
+      "flutter tips",
+      "flutter tutorial",
+      "app development",
+      "coding shorts",
+      "listview builder",
+      "flutter performance",
+      "flutter listview"
+    ]
+  },
+  "cta": "Next: Move Zeroes 🧩 Don't miss it!",
+  "publishAt": "2026-12-05T13:00:00+05:30"
+}

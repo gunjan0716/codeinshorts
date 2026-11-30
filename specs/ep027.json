@@ -1,0 +1,55 @@
+{
+  "type": "phone",
+  "id": 27,
+  "tag": "Flutter Tip",
+  "title": "Form validation in 30s ✅",
+  "hook": "Stop checking every field by hand 🙅",
+  "screens": [
+    {
+      "bar": "Sign up",
+      "accent": "#EF4444",
+      "items": [
+        "Email|❌ Enter a valid email",
+        "Password|❌ Min 8 characters",
+        "Sign up|Tap"
+      ],
+      "tap": 2,
+      "say": "Tap submit → errors appear ❌"
+    },
+    {
+      "bar": "Sign up",
+      "accent": "#22C55E",
+      "items": [
+        "Email|gunjan@mail.com ✅",
+        "Password|•••••••• ✅",
+        "Sign up|Tap"
+      ],
+      "tap": 2,
+      "snack": "Account created 🎉",
+      "say": "All valid → submit ✅"
+    }
+  ],
+  "code": "final key = GlobalKey<FormState>();\n\nTextFormField(\n  validator: (v) => v!.contains('@')\n      ? null : 'Enter a valid email',\n);\n\nif (key.currentState!.validate()) save();",
+  "lang": "main.dart",
+  "points": [
+    "Wrap the fields in Form(key: key)",
+    "validator returns null when the value is OK",
+    "autovalidateMode gives live feedback"
+  ],
+  "yt": {
+    "title": "Flutter Form Validation in 30 Seconds ✅ #shorts",
+    "description": "Validate every field at once with Form and a GlobalKey.\n\nif (key.currentState!.validate()) save();\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#flutter #dart #flutterdev #appdevelopment #mobiledev #coding #shorts #programming",
+    "tags": [
+      "flutter",
+      "dart",
+      "flutter tips",
+      "flutter tutorial",
+      "app development",
+      "coding shorts",
+      "form validation",
+      "textformfield"
+    ]
+  },
+  "cta": "Next: Minimum Size Subarray 🧩 Don't miss it!",
+  "publishAt": "2026-12-22T13:00:00+05:30"
+}

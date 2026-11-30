@@ -1,0 +1,88 @@
+{
+  "type": "leetcode",
+  "id": 977,
+  "title": "Squares of Sorted Array",
+  "difficulty": "Easy",
+  "hook": "Negative numbers break sorting… unless you do this 👀",
+  "problem": "Sorted array (with negatives). Return the squares, also sorted.",
+  "array": [
+    -4,
+    -1,
+    0,
+    3,
+    10
+  ],
+  "approach": "Two pointers 💡",
+  "idea": "The biggest square is always at one of the ENDS.",
+  "steps": [
+    {
+      "hl": [
+        0,
+        4
+      ],
+      "ptr": {
+        "L": 0,
+        "R": 4
+      },
+      "vars": "16 vs 100 → place 100",
+      "say": "Biggest square sits at an end"
+    },
+    {
+      "hl": [
+        0,
+        3
+      ],
+      "ptr": {
+        "L": 0,
+        "R": 3
+      },
+      "vars": "16 vs 9 → place 16",
+      "say": "Fill the answer from the back ⬅️"
+    },
+    {
+      "hl": [
+        1,
+        3
+      ],
+      "ptr": {
+        "L": 1,
+        "R": 3
+      },
+      "vars": "1 vs 9 → place 9",
+      "say": "Move the side you used"
+    },
+    {
+      "found": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "vars": "[0, 1, 9, 16, 100] ✅",
+      "say": "Sorted in O(n), no sort() ✅"
+    }
+  ],
+  "code": "def sortedSquares(nums):\n    n = len(nums)\n    ans, L, R = [0] * n, 0, n - 1\n    for k in range(n - 1, -1, -1):\n        if abs(nums[L]) > abs(nums[R]):\n            ans[k] = nums[L] ** 2; L += 1\n        else:\n            ans[k] = nums[R] ** 2; R -= 1\n    return ans",
+  "lang": "python",
+  "time": "O(n)",
+  "space": "O(n)",
+  "tip": "Squaring + sort() would be O(n log n)",
+  "yt": {
+    "title": "Squares of a Sorted Array in O(n) ⚡ LeetCode 977 #shorts",
+    "description": "LeetCode 977 – Squares of a Sorted Array with two pointers.\n\n⏱ Time: O(n) | Space: O(n)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#leetcode #dsa #coding #python #interviewprep #shorts #programming #codinginterview",
+    "tags": [
+      "leetcode",
+      "leetcode 977",
+      "squares of sorted array",
+      "dsa",
+      "python",
+      "coding interview",
+      "coding shorts",
+      "two pointers",
+      "sorted squares"
+    ]
+  },
+  "cta": "Next: Swipe to delete 👉🗑️ 🧩 Don't miss it!",
+  "publishAt": "2026-12-25T13:00:00+05:30"
+}

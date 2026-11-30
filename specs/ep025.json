@@ -1,0 +1,81 @@
+{
+  "type": "leetcode",
+  "id": 136,
+  "title": "Single Number",
+  "difficulty": "Easy",
+  "hook": "No HashMap, no sorting. One operator solves it 🤯",
+  "problem": "Every number appears twice except one. Find it.",
+  "array": [
+    4,
+    1,
+    2,
+    1,
+    2
+  ],
+  "approach": "XOR magic ✨",
+  "idea": "a ^ a = 0 and a ^ 0 = a",
+  "steps": [
+    {
+      "hl": [
+        0
+      ],
+      "ptr": {
+        "i": 0
+      },
+      "vars": "x = 0 ^ 4 = 4",
+      "say": "XOR every number together"
+    },
+    {
+      "hl": [
+        1,
+        2
+      ],
+      "ptr": {
+        "i": 2
+      },
+      "vars": "x = 4 ^ 1 ^ 2 = 7",
+      "say": "Keep going…"
+    },
+    {
+      "hl": [
+        3,
+        4
+      ],
+      "ptr": {
+        "i": 4
+      },
+      "vars": "x = 7 ^ 1 ^ 2 = 4",
+      "say": "Pairs cancel out: a ^ a = 0"
+    },
+    {
+      "found": [
+        0
+      ],
+      "vars": "answer = 4 ✅",
+      "say": "The single one survives ✅"
+    }
+  ],
+  "code": "def singleNumber(nums):\n    x = 0\n    for n in nums:\n        x ^= n\n    return x",
+  "lang": "python",
+  "time": "O(n)",
+  "space": "O(1)",
+  "tip": "Order doesn't matter: XOR is commutative",
+  "yt": {
+    "title": "Single Number with XOR Magic ✨ LeetCode 136 #shorts",
+    "description": "LeetCode 136 – Single Number solved with XOR in O(1) space.\n\n⏱ Time: O(n) | Space: O(1)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#leetcode #dsa #coding #python #interviewprep #shorts #programming #codinginterview",
+    "tags": [
+      "leetcode",
+      "leetcode 136",
+      "single number",
+      "dsa",
+      "python",
+      "coding interview",
+      "coding shorts",
+      "xor",
+      "bit manipulation",
+      "single number"
+    ]
+  },
+  "cta": "Next: Majority Element 🧩 Don't miss it!",
+  "publishAt": "2026-12-20T13:00:00+05:30"
+}

@@ -1,0 +1,78 @@
+{
+  "type": "leetcode",
+  "id": 167,
+  "title": "Two Sum II",
+  "difficulty": "Medium",
+  "hook": "Sorted array? Don't use a HashMap here 👀",
+  "problem": "Sorted array. Find two numbers that add up to target (1-indexed).",
+  "array": [
+    1,
+    3,
+    4,
+    6,
+    9
+  ],
+  "approach": "Two pointers 💡",
+  "idea": "Sum too big → move R left. Too small → move L right.",
+  "steps": [
+    {
+      "hl": [
+        0,
+        4
+      ],
+      "ptr": {
+        "L": 0,
+        "R": 4
+      },
+      "vars": "1 + 9 = 10 > 9",
+      "say": "Too big → move R left ⬅️"
+    },
+    {
+      "hl": [
+        0,
+        3
+      ],
+      "ptr": {
+        "L": 0,
+        "R": 3
+      },
+      "vars": "1 + 6 = 7 < 9",
+      "say": "Too small → move L right ➡️"
+    },
+    {
+      "found": [
+        1,
+        3
+      ],
+      "ptr": {
+        "L": 1,
+        "R": 3
+      },
+      "vars": "3 + 6 = 9 ✅",
+      "say": "Found it! Answer = [2, 4]"
+    }
+  ],
+  "code": "def twoSum(nums, target):\n    L, R = 0, len(nums) - 1\n    while L < R:\n        s = nums[L] + nums[R]\n        if s == target:\n            return [L + 1, R + 1]\n        if s < target:\n            L += 1\n        else:\n            R -= 1",
+  "lang": "python",
+  "time": "O(n)",
+  "space": "O(1)",
+  "tip": "Sorted input → think two pointers first",
+  "target": 9,
+  "yt": {
+    "title": "Two Sum II with Two Pointers 👉👈 LeetCode 167 #shorts",
+    "description": "LeetCode 167 – Two Sum II solved with two pointers, O(1) space.\n\n⏱ Time: O(n) | Space: O(1)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#leetcode #dsa #coding #python #interviewprep #shorts #programming #codinginterview",
+    "tags": [
+      "leetcode",
+      "leetcode 167",
+      "two sum ii",
+      "dsa",
+      "python",
+      "coding interview",
+      "coding shorts",
+      "two sum ii",
+      "two pointers"
+    ]
+  },
+  "cta": "Next: Add const, get free performance ⚡ 🧩 Don't miss it!",
+  "publishAt": "2026-12-09T13:00:00+05:30"
+}

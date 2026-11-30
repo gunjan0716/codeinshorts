@@ -1,0 +1,54 @@
+{
+  "type": "phone",
+  "id": 31,
+  "tag": "Flutter Tip",
+  "title": "Swipe to delete 👉🗑️",
+  "hook": "Gmail-style swipe to delete in a few lines",
+  "screens": [
+    {
+      "bar": "Tasks",
+      "items": [
+        "Buy milk|Today",
+        "Fix login bug|Today",
+        "Gym|6 PM",
+        "Call mom|Tonight"
+      ],
+      "tap": 1,
+      "say": "Swipe a task sideways 👉"
+    },
+    {
+      "bar": "Tasks",
+      "accent": "#EF4444",
+      "items": [
+        "Buy milk|Today",
+        "Gym|6 PM",
+        "Call mom|Tonight"
+      ],
+      "snack": "Task deleted · UNDO",
+      "say": "Gone — with undo 🗑️"
+    }
+  ],
+  "code": "Dismissible(\n  key: ValueKey(task.id),\n  background: Container(color: Colors.red),\n  onDismissed: (_) => remove(task),\n  child: TaskTile(task),\n);",
+  "lang": "main.dart",
+  "points": [
+    "The key must be unique and stable",
+    "Remove the item from your list in onDismissed",
+    "confirmDismiss can ask 'Are you sure?'"
+  ],
+  "yt": {
+    "title": "Swipe to Delete in Flutter 👉🗑️ Dismissible #shorts",
+    "description": "Dismissible gives any list row a swipe-to-delete gesture.\n\nDismissible(key: ValueKey(id), onDismissed: ...)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#flutter #dart #flutterdev #appdevelopment #mobiledev #coding #shorts #programming",
+    "tags": [
+      "flutter",
+      "dart",
+      "flutter tips",
+      "flutter tutorial",
+      "app development",
+      "coding shorts",
+      "dismissible",
+      "swipe to delete"
+    ]
+  },
+  "cta": "Next: Missing Number 🧩 Don't miss it!",
+  "publishAt": "2026-12-26T13:00:00+05:30"
+}

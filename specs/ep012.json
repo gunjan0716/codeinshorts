@@ -1,0 +1,84 @@
+{
+  "type": "leetcode",
+  "id": 26,
+  "title": "Remove Duplicates",
+  "difficulty": "Easy",
+  "hook": "Sorted array? Then this is a 6-line problem 🔥",
+  "problem": "Sorted array: remove duplicates in place and return the new length k.",
+  "array": [
+    1,
+    1,
+    2,
+    3,
+    3
+  ],
+  "approach": "Write pointer 💡",
+  "idea": "Sorted → duplicates sit together. k = next free spot.",
+  "steps": [
+    {
+      "hl": [
+        1
+      ],
+      "ptr": {
+        "i": 1,
+        "k": 1
+      },
+      "vars": "k = 1",
+      "say": "1 == 1 → duplicate, skip"
+    },
+    {
+      "hl": [
+        2
+      ],
+      "ptr": {
+        "i": 2,
+        "k": 1
+      },
+      "vars": "nums[1] = 2, k = 2",
+      "say": "2 is new → write it at k"
+    },
+    {
+      "hl": [
+        3
+      ],
+      "ptr": {
+        "i": 3,
+        "k": 2
+      },
+      "vars": "nums[2] = 3, k = 3",
+      "say": "3 is new → write it"
+    },
+    {
+      "hl": [
+        4
+      ],
+      "ptr": {
+        "i": 4
+      },
+      "vars": "[1, 2, 3, _, _] → k = 3 ✅",
+      "say": "3 again → skip. Answer k = 3 ✅"
+    }
+  ],
+  "code": "def removeDuplicates(nums):\n    k = 1\n    for i in range(1, len(nums)):\n        if nums[i] != nums[i - 1]:\n            nums[k] = nums[i]\n            k += 1\n    return k",
+  "lang": "python",
+  "time": "O(n)",
+  "space": "O(1)",
+  "tip": "Compare with the previous element — no set needed",
+  "yt": {
+    "title": "Remove Duplicates from Sorted Array 🧹 LeetCode 26 #shorts",
+    "description": "LeetCode 26 – Remove Duplicates from Sorted Array in place.\n\n⏱ Time: O(n) | Space: O(1)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#leetcode #dsa #coding #python #interviewprep #shorts #programming #codinginterview",
+    "tags": [
+      "leetcode",
+      "leetcode 26",
+      "remove duplicates",
+      "dsa",
+      "python",
+      "coding interview",
+      "coding shorts",
+      "remove duplicates",
+      "two pointers"
+    ]
+  },
+  "cta": "Next: Hero Animation in Flutter ✨ 🧩 Don't miss it!",
+  "publishAt": "2026-12-07T13:00:00+05:30"
+}

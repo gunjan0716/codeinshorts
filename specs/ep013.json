@@ -1,0 +1,64 @@
+{
+  "type": "phone",
+  "id": 13,
+  "tag": "Flutter Tip",
+  "title": "Hero Animation in Flutter ✨",
+  "hook": "That 'image flies to the next screen' effect is built in!",
+  "screens": [
+    {
+      "bar": "Shop",
+      "items": [
+        "Sneakers|₹2,999",
+        "Headphones|₹1,499",
+        "Watch|₹4,999",
+        "Backpack|₹999"
+      ],
+      "tap": 0,
+      "say": "Tap a product 👆"
+    },
+    {
+      "bar": "Sneakers",
+      "accent": "#F472B6",
+      "items": [
+        "Sneakers|image flew in ✨",
+        "Size|UK 8",
+        "Color|White",
+        "Add to cart|₹2,999"
+      ],
+      "say": "The image flies to the next page ✨"
+    },
+    {
+      "bar": "Shop",
+      "items": [
+        "Sneakers|₹2,999",
+        "Headphones|₹1,499",
+        "Watch|₹4,999",
+        "Backpack|₹999"
+      ],
+      "say": "…and flies back when you go back 🔁"
+    }
+  ],
+  "code": "// List page\nHero(tag: p.id, child: Image(p.img))\n\n// Details page\nHero(tag: p.id, child: Image(p.img))",
+  "lang": "main.dart",
+  "points": [
+    "Same tag on both screens = Hero animation",
+    "Tags must be unique on one screen",
+    "Works with any widget, not just images"
+  ],
+  "yt": {
+    "title": "Hero Animation in Flutter ✨ Just 2 Lines #shorts",
+    "description": "Wrap the same widget in Hero with the same tag on both screens.\n\nHero(tag: id, child: ...)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#flutter #dart #flutterdev #appdevelopment #mobiledev #coding #shorts #programming",
+    "tags": [
+      "flutter",
+      "dart",
+      "flutter tips",
+      "flutter tutorial",
+      "app development",
+      "coding shorts",
+      "hero animation",
+      "flutter animation"
+    ]
+  },
+  "cta": "Next: Two Sum II 🧩 Don't miss it!",
+  "publishAt": "2026-12-08T13:00:00+05:30"
+}

@@ -1,0 +1,87 @@
+{
+  "type": "leetcode",
+  "id": 11,
+  "title": "Container With Most Water",
+  "difficulty": "Medium",
+  "hook": "O(n²) is easy. The O(n) trick is genius 🤯",
+  "problem": "Pick two walls that hold the most water. Area = shorter wall × width.",
+  "array": [
+    1,
+    8,
+    6,
+    2,
+    5,
+    4,
+    8
+  ],
+  "approach": "Two pointers 💡",
+  "idea": "Start wide. Always move the SHORTER wall inward.",
+  "steps": [
+    {
+      "hl": [
+        0,
+        6
+      ],
+      "ptr": {
+        "L": 0,
+        "R": 6
+      },
+      "vars": "area = 1 × 6 = 6",
+      "say": "Area = shorter wall × width"
+    },
+    {
+      "hl": [
+        1,
+        6
+      ],
+      "ptr": {
+        "L": 1,
+        "R": 6
+      },
+      "vars": "area = 8 × 5 = 40 🔥",
+      "say": "Moved the shorter wall (L) in"
+    },
+    {
+      "hl": [
+        1,
+        5
+      ],
+      "ptr": {
+        "L": 1,
+        "R": 5
+      },
+      "vars": "area = 4 × 4 = 16",
+      "say": "Smaller → best stays 40"
+    },
+    {
+      "found": [
+        1,
+        6
+      ],
+      "vars": "best = 40 ✅",
+      "say": "Pointers meet → answer 40 ✅"
+    }
+  ],
+  "code": "def maxArea(h):\n    L, R, best = 0, len(h) - 1, 0\n    while L < R:\n        area = min(h[L], h[R]) * (R - L)\n        best = max(best, area)\n        if h[L] < h[R]:\n            L += 1\n        else:\n            R -= 1\n    return best",
+  "lang": "python",
+  "time": "O(n)",
+  "space": "O(1)",
+  "tip": "Moving the taller wall can never help",
+  "yt": {
+    "title": "Container With Most Water in O(n) 🌊 LeetCode 11 #shorts",
+    "description": "LeetCode 11 – Container With Most Water with the two-pointer trick.\n\n⏱ Time: O(n) | Space: O(1)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#leetcode #dsa #coding #python #interviewprep #shorts #programming #codinginterview",
+    "tags": [
+      "leetcode",
+      "leetcode 11",
+      "container with most water",
+      "dsa",
+      "python",
+      "coding interview",
+      "coding shorts",
+      "container with most water",
+      "two pointers"
+    ]
+  },
+  "cta": "Next: FutureBuilder: loading, error, data ⏳ 🧩 Don't miss it!",
+  "publishAt": "2026-12-11T13:00:00+05:30"
+}

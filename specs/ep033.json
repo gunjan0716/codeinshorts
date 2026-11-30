@@ -1,0 +1,76 @@
+{
+  "type": "leetcode",
+  "id": 724,
+  "title": "Find Pivot Index",
+  "difficulty": "Easy",
+  "hook": "Prefix sums make this O(n) in 7 lines ➕",
+  "problem": "Find the index where the left sum equals the right sum.",
+  "array": [
+    1,
+    7,
+    3,
+    6,
+    5,
+    6
+  ],
+  "approach": "Prefix sum ➕",
+  "idea": "right = total − left − nums[i]",
+  "steps": [
+    {
+      "vars": "total = 28",
+      "say": "Get the total once"
+    },
+    {
+      "hl": [
+        0,
+        1,
+        2
+      ],
+      "ptr": {
+        "i": 3
+      },
+      "vars": "left = 1 + 7 + 3 = 11",
+      "say": "Keep a running left sum"
+    },
+    {
+      "hl": [
+        4,
+        5
+      ],
+      "ptr": {
+        "i": 3
+      },
+      "vars": "right = 28 − 11 − 6 = 11",
+      "say": "right = total − left − nums[i]"
+    },
+    {
+      "found": [
+        3
+      ],
+      "vars": "11 == 11 → pivot = 3 ✅",
+      "say": "Left equals right → answer 3 ✅"
+    }
+  ],
+  "code": "def pivotIndex(nums):\n    total, left = sum(nums), 0\n    for i, x in enumerate(nums):\n        if left == total - left - x:\n            return i\n        left += x\n    return -1",
+  "lang": "python",
+  "time": "O(n)",
+  "space": "O(1)",
+  "tip": "Running sums beat recomputing every time",
+  "yt": {
+    "title": "Find Pivot Index with Prefix Sums ➕ LeetCode 724 #shorts",
+    "description": "LeetCode 724 – Find Pivot Index with a running prefix sum.\n\n⏱ Time: O(n) | Space: O(1)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#leetcode #dsa #coding #python #interviewprep #shorts #programming #codinginterview",
+    "tags": [
+      "leetcode",
+      "leetcode 724",
+      "find pivot index",
+      "dsa",
+      "python",
+      "coding interview",
+      "coding shorts",
+      "prefix sum",
+      "pivot index"
+    ]
+  },
+  "cta": "Next: Bottom navigation (Material 3) 🧭 🧩 Don't miss it!",
+  "publishAt": "2026-12-28T13:00:00+05:30"
+}

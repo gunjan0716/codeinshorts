@@ -1,0 +1,93 @@
+{
+  "type": "leetcode",
+  "id": 125,
+  "title": "Valid Palindrome",
+  "difficulty": "Easy",
+  "hook": "'A man, a plan, a canal: Panama' — palindrome? 🤔",
+  "problem": "Ignoring case and non-letters, does it read the same both ways?",
+  "array": [
+    "r",
+    "a",
+    "c",
+    "e",
+    "c",
+    "a",
+    "r"
+  ],
+  "approach": "Two pointers 💡",
+  "idea": "Compare from both ends and walk inward.",
+  "steps": [
+    {
+      "hl": [
+        0,
+        6
+      ],
+      "ptr": {
+        "L": 0,
+        "R": 6
+      },
+      "vars": "'r' == 'r'",
+      "say": "Compare both ends"
+    },
+    {
+      "hl": [
+        1,
+        5
+      ],
+      "ptr": {
+        "L": 1,
+        "R": 5
+      },
+      "vars": "'a' == 'a'",
+      "say": "Match → move both inward"
+    },
+    {
+      "hl": [
+        2,
+        4
+      ],
+      "ptr": {
+        "L": 2,
+        "R": 4
+      },
+      "vars": "'c' == 'c'",
+      "say": "Still matching…"
+    },
+    {
+      "found": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "vars": "L meets R ✅",
+      "say": "Palindrome → true ✅"
+    }
+  ],
+  "code": "def isPalindrome(s):\n    s = [c for c in s.lower() if c.isalnum()]\n    L, R = 0, len(s) - 1\n    while L < R:\n        if s[L] != s[R]:\n            return False\n        L, R = L + 1, R - 1\n    return True",
+  "lang": "python",
+  "time": "O(n)",
+  "space": "O(n)",
+  "tip": "Skip non-letters with the pointers for O(1) space",
+  "yt": {
+    "title": "Valid Palindrome with Two Pointers 🔁 LeetCode 125 #shorts",
+    "description": "LeetCode 125 – Valid Palindrome with two pointers.\n\n⏱ Time: O(n) | Space: O(n)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#leetcode #dsa #coding #python #interviewprep #shorts #programming #codinginterview",
+    "tags": [
+      "leetcode",
+      "leetcode 125",
+      "valid palindrome",
+      "dsa",
+      "python",
+      "coding interview",
+      "coding shorts",
+      "valid palindrome",
+      "two pointers",
+      "strings"
+    ]
+  },
+  "cta": "Next: Fix 'Bottom Overflowed' 🟨⬛ 🧩 Don't miss it!",
+  "publishAt": "2026-12-14T13:00:00+05:30"
+}

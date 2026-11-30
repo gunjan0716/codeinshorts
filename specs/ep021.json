@@ -1,0 +1,109 @@
+{
+  "type": "leetcode",
+  "id": 3,
+  "title": "Longest Substring",
+  "difficulty": "Medium",
+  "hook": "The #1 sliding-window question in interviews 🪟",
+  "problem": "Length of the longest substring without repeating characters.",
+  "array": [
+    "p",
+    "w",
+    "w",
+    "k",
+    "e",
+    "w"
+  ],
+  "approach": "Sliding window 🪟",
+  "idea": "Grow R. On a repeat, jump L past the last copy.",
+  "steps": [
+    {
+      "hl": [
+        0,
+        1
+      ],
+      "ptr": {
+        "L": 0,
+        "R": 1
+      },
+      "map": {
+        "p": 0,
+        "w": 1
+      },
+      "vars": "'pw' → 2",
+      "say": "Grow the window to the right ➡️"
+    },
+    {
+      "hl": [
+        2
+      ],
+      "ptr": {
+        "R": 2
+      },
+      "map": {
+        "p": 0,
+        "w": 2
+      },
+      "vars": "repeat 'w' → L = 2",
+      "say": "Repeat! Jump L past the old 'w'"
+    },
+    {
+      "hl": [
+        2,
+        3,
+        4
+      ],
+      "ptr": {
+        "L": 2,
+        "R": 4
+      },
+      "map": {
+        "w": 2,
+        "k": 3,
+        "e": 4
+      },
+      "vars": "'wke' → 3 🔥",
+      "say": "New best length = 3"
+    },
+    {
+      "hl": [
+        3,
+        4,
+        5
+      ],
+      "ptr": {
+        "L": 3,
+        "R": 5
+      },
+      "map": {
+        "w": 5,
+        "k": 3,
+        "e": 4
+      },
+      "vars": "best = 3 ✅",
+      "say": "Answer = 3 ('wke') ✅"
+    }
+  ],
+  "code": "def lengthOfLongestSubstring(s):\n    last, L, best = {}, 0, 0\n    for R, c in enumerate(s):\n        if last.get(c, -1) >= L:\n            L = last[c] + 1\n        last[c] = R\n        best = max(best, R - L + 1)\n    return best",
+  "lang": "python",
+  "time": "O(n)",
+  "space": "O(k)",
+  "tip": "Sliding window + 'last seen' map = the pattern",
+  "mapLabel": "last seen {char → index}",
+  "yt": {
+    "title": "Longest Substring Without Repeating 🪟 LeetCode 3 #shorts",
+    "description": "LeetCode 3 – Longest Substring Without Repeating Characters with a sliding window.\n\n⏱ Time: O(n) | Space: O(k)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#leetcode #dsa #coding #python #interviewprep #shorts #programming #codinginterview",
+    "tags": [
+      "leetcode",
+      "leetcode 3",
+      "longest substring",
+      "dsa",
+      "python",
+      "coding interview",
+      "coding shorts",
+      "sliding window",
+      "longest substring"
+    ]
+  },
+  "cta": "Next: Responsive UI with LayoutBuilder 📱💻 🧩 Don't miss it!",
+  "publishAt": "2026-12-16T13:00:00+05:30"
+}

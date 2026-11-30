@@ -1,0 +1,56 @@
+{
+  "type": "phone",
+  "id": 15,
+  "tag": "Flutter Tip",
+  "title": "Add const, get free performance ⚡",
+  "hook": "One keyword makes your Flutter app rebuild less 🔥",
+  "screens": [
+    {
+      "bar": "Counter",
+      "accent": "#EF4444",
+      "items": [
+        "Count|1",
+        "Header|rebuilt ❌",
+        "Footer|rebuilt ❌",
+        "+1|Tap"
+      ],
+      "tap": 3,
+      "say": "Without const: everything rebuilds ❌"
+    },
+    {
+      "bar": "Counter",
+      "accent": "#22C55E",
+      "items": [
+        "Count|2",
+        "Header|skipped ✅",
+        "Footer|skipped ✅",
+        "+1|Tap"
+      ],
+      "tap": 3,
+      "say": "With const: only Count rebuilds ✅"
+    }
+  ],
+  "code": "Column(children: [\n  const Header(),  // never rebuilt\n  Text('$count'),  // rebuilt\n  const Footer(),  // never rebuilt\n]);",
+  "lang": "main.dart",
+  "points": [
+    "const widgets are created once and reused",
+    "Turn on the prefer_const lint to catch them",
+    "Give your own widgets const constructors"
+  ],
+  "yt": {
+    "title": "Add const in Flutter = Free Performance ⚡ #shorts",
+    "description": "const widgets are built once and skipped on every rebuild.\n\nconst Header()  // never rebuilt\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#flutter #dart #flutterdev #appdevelopment #mobiledev #coding #shorts #programming",
+    "tags": [
+      "flutter",
+      "dart",
+      "flutter tips",
+      "flutter tutorial",
+      "app development",
+      "coding shorts",
+      "flutter const",
+      "flutter performance"
+    ]
+  },
+  "cta": "Next: Container With Most Water 🧩 Don't miss it!",
+  "publishAt": "2026-12-10T13:00:00+05:30"
+}

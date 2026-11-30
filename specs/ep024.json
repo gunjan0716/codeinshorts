@@ -1,0 +1,51 @@
+{
+  "type": "phone",
+  "id": 24,
+  "tag": "Flutter Tip",
+  "title": "SnackBar the right way 🍫",
+  "hook": "SnackBar not showing? You're using the wrong context 👀",
+  "screens": [
+    {
+      "bar": "Cart",
+      "items": [
+        "Sneakers|₹2,999",
+        "Headphones|₹1,499",
+        "Remove item|Tap"
+      ],
+      "tap": 2,
+      "say": "Remove an item 👆"
+    },
+    {
+      "bar": "Cart",
+      "accent": "#0EA5E9",
+      "items": [
+        "Headphones|₹1,499"
+      ],
+      "snack": "Item removed · UNDO",
+      "say": "Confirm it with a SnackBar ✅"
+    }
+  ],
+  "code": "ScaffoldMessenger.of(context).showSnackBar(\n  SnackBar(\n    content: Text('Item removed'),\n    action: SnackBarAction(\n      label: 'UNDO',\n      onPressed: undo,\n    ),\n  ),\n);",
+  "lang": "main.dart",
+  "points": [
+    "Use ScaffoldMessenger, not Scaffold.of",
+    "Add an action for undo",
+    "hideCurrentSnackBar() avoids a long queue"
+  ],
+  "yt": {
+    "title": "Show a SnackBar in Flutter (with Undo) 🍫 #shorts",
+    "description": "ScaffoldMessenger shows SnackBars that survive navigation.\n\nScaffoldMessenger.of(context).showSnackBar(...)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#flutter #dart #flutterdev #appdevelopment #mobiledev #coding #shorts #programming",
+    "tags": [
+      "flutter",
+      "dart",
+      "flutter tips",
+      "flutter tutorial",
+      "app development",
+      "coding shorts",
+      "snackbar",
+      "flutter snackbar"
+    ]
+  },
+  "cta": "Next: Single Number 🧩 Don't miss it!",
+  "publishAt": "2026-12-19T13:00:00+05:30"
+}

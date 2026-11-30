@@ -1,0 +1,78 @@
+{
+  "type": "leetcode",
+  "id": 238,
+  "title": "Product Except Self",
+  "difficulty": "Medium",
+  "hook": "No division allowed. Here's the O(n) trick 🔥",
+  "problem": "Return an array where each item is the product of all OTHER items.",
+  "array": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "approach": "Prefix × suffix 💡",
+  "idea": "Answer = product of everything left × everything right.",
+  "steps": [
+    {
+      "hl": [
+        0,
+        1,
+        2
+      ],
+      "vars": "left = [1, 1, 2, 6]",
+      "say": "Pass 1: product of everything LEFT"
+    },
+    {
+      "hl": [
+        1,
+        2,
+        3
+      ],
+      "vars": "right = [24, 12, 4, 1]",
+      "say": "Pass 2: product of everything RIGHT"
+    },
+    {
+      "hl": [
+        2
+      ],
+      "ptr": {
+        "i": 2
+      },
+      "vars": "2 × 4 = 8",
+      "say": "i = 2: left 2 × right 4 = 8"
+    },
+    {
+      "found": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "vars": "ans = [24, 12, 8, 6] ✅",
+      "say": "Two passes, no division ✅"
+    }
+  ],
+  "code": "def productExceptSelf(nums):\n    n = len(nums)\n    ans = [1] * n\n    for i in range(1, n):\n        ans[i] = ans[i - 1] * nums[i - 1]\n    right = 1\n    for i in range(n - 1, -1, -1):\n        ans[i] *= right\n        right *= nums[i]\n    return ans",
+  "lang": "python",
+  "time": "O(n)",
+  "space": "O(1) extra",
+  "tip": "That's why interviewers ban division",
+  "yt": {
+    "title": "Product of Array Except Self ✖️ LeetCode 238 #shorts",
+    "description": "LeetCode 238 – Product of Array Except Self with prefix and suffix products.\n\n⏱ Time: O(n) | Space: O(1) extra\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#leetcode #dsa #coding #python #interviewprep #shorts #programming #codinginterview",
+    "tags": [
+      "leetcode",
+      "leetcode 238",
+      "product except self",
+      "dsa",
+      "python",
+      "coding interview",
+      "coding shorts",
+      "product of array except self",
+      "prefix sum"
+    ]
+  },
+  "cta": "Next: Valid Palindrome 🧩 Don't miss it!",
+  "publishAt": "2026-12-13T13:00:00+05:30"
+}

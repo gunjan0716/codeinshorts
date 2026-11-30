@@ -1,0 +1,96 @@
+{
+  "type": "leetcode",
+  "id": 169,
+  "title": "Majority Element",
+  "difficulty": "Easy",
+  "hook": "Find the majority with O(1) space — it's a vote 🗳️",
+  "problem": "Find the element that appears more than n/2 times.",
+  "array": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    2
+  ],
+  "approach": "Boyer-Moore vote 🗳️",
+  "idea": "Same as candidate → +1. Different → −1. At 0 → new candidate.",
+  "steps": [
+    {
+      "hl": [
+        0,
+        1
+      ],
+      "ptr": {
+        "i": 1
+      },
+      "vars": "cand = 2, count = 2",
+      "say": "Same as candidate → count +1"
+    },
+    {
+      "hl": [
+        2,
+        3
+      ],
+      "ptr": {
+        "i": 3
+      },
+      "vars": "cand = 2, count = 0",
+      "say": "Different → count −1"
+    },
+    {
+      "hl": [
+        4
+      ],
+      "ptr": {
+        "i": 4
+      },
+      "vars": "cand = 1, count = 1",
+      "say": "Count hit 0 → new candidate"
+    },
+    {
+      "hl": [
+        5,
+        6
+      ],
+      "ptr": {
+        "i": 6
+      },
+      "vars": "cand = 2, count = 1",
+      "say": "The majority wins in the end"
+    },
+    {
+      "found": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "vars": "answer = 2 ✅",
+      "say": "O(1) space vote ✅"
+    }
+  ],
+  "code": "def majorityElement(nums):\n    cand, count = None, 0\n    for n in nums:\n        if count == 0:\n            cand = n\n        count += 1 if n == cand else -1\n    return cand",
+  "lang": "python",
+  "time": "O(n)",
+  "space": "O(1)",
+  "tip": "Works because the majority outnumbers everyone else",
+  "yt": {
+    "title": "Majority Element: Boyer-Moore Vote 🗳️ LeetCode 169 #shorts",
+    "description": "LeetCode 169 – Majority Element with the Boyer-Moore voting algorithm.\n\n⏱ Time: O(n) | Space: O(1)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#leetcode #dsa #coding #python #interviewprep #shorts #programming #codinginterview",
+    "tags": [
+      "leetcode",
+      "leetcode 169",
+      "majority element",
+      "dsa",
+      "python",
+      "coding interview",
+      "coding shorts",
+      "boyer moore",
+      "majority element"
+    ]
+  },
+  "cta": "Next: Form validation in 30s ✅ 🧩 Don't miss it!",
+  "publishAt": "2026-12-21T13:00:00+05:30"
+}

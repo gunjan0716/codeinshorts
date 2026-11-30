@@ -1,0 +1,84 @@
+{
+  "type": "leetcode",
+  "id": 485,
+  "title": "Max Consecutive Ones",
+  "difficulty": "Easy",
+  "hook": "One pass, one counter, done ✅",
+  "problem": "Return the longest run of 1s in a binary array.",
+  "array": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+  ],
+  "approach": "Running counter 🔢",
+  "idea": "Count the current run. A 0 resets it.",
+  "steps": [
+    {
+      "hl": [
+        0,
+        1
+      ],
+      "ptr": {
+        "i": 1
+      },
+      "vars": "run = 2, best = 2",
+      "say": "Count the current run of 1s"
+    },
+    {
+      "hl": [
+        2
+      ],
+      "ptr": {
+        "i": 2
+      },
+      "vars": "run = 0, best = 2",
+      "say": "A 0 resets the run"
+    },
+    {
+      "hl": [
+        3,
+        4,
+        5
+      ],
+      "ptr": {
+        "i": 5
+      },
+      "vars": "run = 3, best = 3 🔥",
+      "say": "New best!"
+    },
+    {
+      "found": [
+        3,
+        4,
+        5
+      ],
+      "vars": "answer = 3 ✅",
+      "say": "One pass, O(1) space ✅"
+    }
+  ],
+  "code": "def findMaxConsecutiveOnes(nums):\n    run = best = 0\n    for x in nums:\n        run = run + 1 if x else 0\n        best = max(best, run)\n    return best",
+  "lang": "python",
+  "time": "O(n)",
+  "space": "O(1)",
+  "tip": "This counter pattern shows up everywhere",
+  "yt": {
+    "title": "Max Consecutive Ones in One Pass ✅ LeetCode 485 #shorts",
+    "description": "LeetCode 485 – Max Consecutive Ones with a running counter.\n\n⏱ Time: O(n) | Space: O(1)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#leetcode #dsa #coding #python #interviewprep #shorts #programming #codinginterview",
+    "tags": [
+      "leetcode",
+      "leetcode 485",
+      "max consecutive ones",
+      "dsa",
+      "python",
+      "coding interview",
+      "coding shorts",
+      "max consecutive ones",
+      "arrays"
+    ]
+  },
+  "cta": "Follow for daily coding shorts 🧩",
+  "publishAt": "2026-12-30T13:00:00+05:30"
+}

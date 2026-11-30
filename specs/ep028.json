@@ -1,0 +1,90 @@
+{
+  "type": "leetcode",
+  "id": 209,
+  "title": "Minimum Size Subarray",
+  "difficulty": "Medium",
+  "hook": "Shortest subarray with sum ≥ target — sliding window 🪟",
+  "problem": "Smallest length of a subarray whose sum is ≥ target.",
+  "array": [
+    2,
+    3,
+    1,
+    2,
+    4,
+    3
+  ],
+  "approach": "Sliding window 🪟",
+  "idea": "Grow R until sum ≥ target, then shrink L.",
+  "steps": [
+    {
+      "hl": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ptr": {
+        "L": 0,
+        "R": 3
+      },
+      "vars": "sum = 8 ≥ 7 → len 4",
+      "say": "Grow R until sum ≥ target"
+    },
+    {
+      "hl": [
+        2,
+        3,
+        4
+      ],
+      "ptr": {
+        "L": 2,
+        "R": 4
+      },
+      "vars": "sum = 7 → len 3",
+      "say": "Shrink L while it still works"
+    },
+    {
+      "hl": [
+        4,
+        5
+      ],
+      "ptr": {
+        "L": 4,
+        "R": 5
+      },
+      "vars": "sum = 7 → len 2 🔥",
+      "say": "Smaller window found!"
+    },
+    {
+      "found": [
+        4,
+        5
+      ],
+      "vars": "answer = 2 ✅",
+      "say": "Each index enters & leaves once ✅"
+    }
+  ],
+  "code": "def minSubArrayLen(target, nums):\n    L, s, best = 0, 0, float('inf')\n    for R, x in enumerate(nums):\n        s += x\n        while s >= target:\n            best = min(best, R - L + 1)\n            s -= nums[L]\n            L += 1\n    return 0 if best == float('inf') else best",
+  "lang": "python",
+  "time": "O(n)",
+  "space": "O(1)",
+  "tip": "Positive numbers only → the window trick works",
+  "target": 7,
+  "yt": {
+    "title": "Minimum Size Subarray Sum 🪟 LeetCode 209 #shorts",
+    "description": "LeetCode 209 – Minimum Size Subarray Sum with a sliding window.\n\n⏱ Time: O(n) | Space: O(1)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#leetcode #dsa #coding #python #interviewprep #shorts #programming #codinginterview",
+    "tags": [
+      "leetcode",
+      "leetcode 209",
+      "minimum size subarray",
+      "dsa",
+      "python",
+      "coding interview",
+      "coding shorts",
+      "sliding window",
+      "subarray sum"
+    ]
+  },
+  "cta": "Next: Pull to refresh in 1 widget 🔄 🧩 Don't miss it!",
+  "publishAt": "2026-12-23T13:00:00+05:30"
+}

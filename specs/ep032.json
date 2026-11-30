@@ -1,0 +1,70 @@
+{
+  "type": "leetcode",
+  "id": 268,
+  "title": "Missing Number",
+  "difficulty": "Easy",
+  "hook": "Find the missing number with one formula 🧮",
+  "problem": "Numbers 0..n with exactly one missing. Find it.",
+  "array": [
+    3,
+    0,
+    1,
+    5,
+    4,
+    6
+  ],
+  "approach": "Math trick 🧮",
+  "idea": "Expected sum − actual sum = the missing number.",
+  "steps": [
+    {
+      "hl": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vars": "expected = 6·7/2 = 21",
+      "say": "Sum of 0..n = n(n+1)/2"
+    },
+    {
+      "hl": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vars": "actual = 19",
+      "say": "Add up what we actually have"
+    },
+    {
+      "vars": "missing = 21 − 19 = 2 ✅",
+      "say": "The difference is the answer ✅"
+    }
+  ],
+  "code": "def missingNumber(nums):\n    n = len(nums)\n    return n * (n + 1) // 2 - sum(nums)",
+  "lang": "python",
+  "time": "O(n)",
+  "space": "O(1)",
+  "tip": "XOR works too and can't overflow",
+  "yt": {
+    "title": "Missing Number in 1 Formula 🧮 LeetCode 268 #shorts",
+    "description": "LeetCode 268 – Missing Number with the sum formula.\n\n⏱ Time: O(n) | Space: O(1)\n\nA new coding short every day 👉 Subscribe @codeinshortsdev\n\n#leetcode #dsa #coding #python #interviewprep #shorts #programming #codinginterview",
+    "tags": [
+      "leetcode",
+      "leetcode 268",
+      "missing number",
+      "dsa",
+      "python",
+      "coding interview",
+      "coding shorts",
+      "missing number",
+      "math"
+    ]
+  },
+  "cta": "Next: Find Pivot Index 🧩 Don't miss it!",
+  "publishAt": "2026-12-27T13:00:00+05:30"
+}
