@@ -1,4 +1,6 @@
 // Renders every specs/*.json that has no matching site/videos/*.mp4 yet.
+// Episodes from RERENDER_FROM on are also re-rendered when they were made with an older engine (marker file epNNN.v).
+const ENGINE_V = '2', RERENDER_FROM = 'ep026';
 const puppeteer = require('puppeteer-core'); const fs = require('fs'); const path = require('path'); const { spawn } = require('child_process');
 const CHROME = process.env.CHROME_PATH || '/usr/bin/google-chrome';
 async function renderOne(b, specPath, out) {
@@ -25,7 +27,8 @@ async function renderOne(b, specPath, out) {
   const list = [];
   for (const f of fs.readdirSync('specs').filter(f => f.endsWith('.json')).sort()) {
     const id = f.replace('.json', ''), out = 'site/videos/' + id;
-    if (!fs.existsSync(out + '.mp4')) { console.log('rendering', id); await renderOne(b, 'specs/' + f, out); }
+    const current = fs.existsSync(out + '.mp4') && (id < RERENDER_FROM || (fs.existsSync(out + '.v') && fs.readFileSync(out + '.v', 'utf8').trim() === ENGINE_V));
+    if (!current) { console.log('rendering', id, 'engine v' + ENGINE_V); await renderOne(b, 'specs/' + f, out); fs.writeFileSync(out + '.v', ENGINE_V); }
     const spec = JSON.parse(fs.readFileSync('specs/' + f));
     list.push({ id, file: 'videos/' + id + '.mp4', thumb: 'videos/' + id + '.jpg', yt: spec.yt || {}, publishAt: spec.publishAt || null });
   }
