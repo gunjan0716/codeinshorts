@@ -29,9 +29,9 @@ New Short every day at **1:00 PM IST** on [youtube.com/@codeinshortsdev](https:/
 | 23 | Fri 18 Dec | Search Insert Position 🎯 LeetCode 35 Binary Search | LeetCode | [▶ Watch](https://youtube.com/shorts/gc-hiDhc29U) | ⏰ Scheduled |
 | 24 | Sat 19 Dec | Show a SnackBar in Flutter (with Undo) 🍫 | Flutter tip | [▶ Watch](https://youtube.com/shorts/e8JJSBPYTOI) | ⏰ Scheduled |
 | 25 | Sun 20 Dec | Single Number with XOR Magic ✨ LeetCode 136 | LeetCode | [▶ Watch](https://youtube.com/shorts/9HjO5jUmmS4) | ⏰ Scheduled |
-| 26 | Mon 21 Dec | Majority Element: Boyer-Moore Vote 🗳️ LeetCode 169 | LeetCode | — | 🎬 Rendered, uploading soon |
-| 27 | Tue 22 Dec | Flutter Form Validation in 30 Seconds ✅ | Flutter tip | — | 🎬 Rendered, uploading soon |
-| 28 | Wed 23 Dec | Minimum Size Subarray Sum 🪟 LeetCode 209 | LeetCode | — | 🎬 Rendered, uploading soon |
+| 26 | Mon 21 Dec | Majority Element: Boyer-Moore Vote 🗳️ LeetCode 169 | LeetCode | [▶ Watch](https://youtube.com/shorts/id0DXcrZdss) | ⏰ Scheduled |
+| 27 | Tue 22 Dec | Flutter Form Validation in 30 Seconds ✅ | Flutter tip | [▶ Watch](https://youtube.com/shorts/aPyQQPwAhPU) | ⏰ Scheduled |
+| 28 | Wed 23 Dec | Minimum Size Subarray Sum 🪟 LeetCode 209 | LeetCode | [▶ Watch](https://youtube.com/shorts/Kj86vIzLhcA) | ⏰ Scheduled |
 | 29 | Thu 24 Dec | Pull to Refresh in Flutter 🔄 RefreshIndicator | Flutter tip | — | 🎬 Rendered, uploading soon |
 | 30 | Fri 25 Dec | Squares of a Sorted Array in O(n) ⚡ LeetCode 977 | LeetCode | — | 🎬 Rendered, uploading soon |
 | 31 | Sat 26 Dec | Swipe to Delete in Flutter 👉🗑️ Dismissible | Flutter tip | — | 🎬 Rendered, uploading soon |
